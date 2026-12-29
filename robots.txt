@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pneuimporte.fr/sitemap.xml
